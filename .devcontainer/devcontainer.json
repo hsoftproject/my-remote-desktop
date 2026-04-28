@@ -1,0 +1,14 @@
+    (وقتی `/` را تایپ کنید، گیت‌هاب خودش پوشه `devcontainer.` را می‌سازد)
+4.  حالا در بخش محتوای فایل، کد زیر را کپی و پیست کنید:
+```json
+{
+"name": "Remote Desktop",
+"image": "dorowu/ubuntu-desktop-lxde-vnc",
+"forwardPorts": [6080],
+"overrideCommand": false,
+"customizations": {
+"vscode": {
+"extensions": []
+}
+}
+}
